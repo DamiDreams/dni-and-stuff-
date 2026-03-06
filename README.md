@@ -14,4 +14,4 @@ PS. i dont take jokes abt minors very lightly. if u make a sexual momment/joke a
 im very into, GACHIAKUTA, MHA, DW, IDV, JJK ( kind of ), HB. !
 
 | warning this is my hvykin list, u can choose to int or not lolll. |
-Shigaraki, Aizawa, MHA | Zanka, Tamsy, GACHIAKUTA | Glisten, Sprout, Goob, DW | Geto, Choso, JJK| Stolas, Loona, Octavia. HB| 
+Shigaraki, Aizawa, MHA | Zanka, Tamsy, GACHIAKUTA | Glisten, Sprout, Goob, DW | Geto, Choso, JJK | Edgar, Luca, IDV | Stolas, Loona, Octavia. HB| 
